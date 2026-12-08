@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://by5dm1ngoxrsu"]
+
+[ext_resource type="Script" uid="uid://d746575a44ty" path="res://scripts/intro.gd" id="1_s2ta7"]
+
+[sub_resource type="SystemFont" id="SystemFont_s2ta7"]
+
+[sub_resource type="FontVariation" id="FontVariation_g4887"]
+base_font = SubResource("SystemFont_s2ta7")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iqqli"]
+bg_color = Color(0.02745098, 0.08235294, 0.14509805, 1)
+border_color = Color(0, 0.8980392, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4887"]
+bg_color = Color(0.02745098, 0.08235294, 0.14509805, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.8980392, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gpnrk"]
+bg_color = Color(0, 0.72156864, 0.83137256, 1)
+border_color = Color(0, 0.8980392, 1, 1)
+
+[node name="Intro" type="Control" unique_id=873920293]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s2ta7")
+
+[node name="Fondo" type="ColorRect" parent="." unique_id=1611169015]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03137255, 0.043137256, 0.07058824, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Titulo" type="Label" parent="." unique_id=1438510768]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0, 0.8980392, 1, 1)
+theme_override_fonts/font = SubResource("FontVariation_g4887")
+theme_override_font_sizes/font_size = 48
+text = "BOLIVIA VERSA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Subtitulo" type="Label" parent="." unique_id=1812920892]
+layout_mode = 0
+offset_left = 364.0
+offset_top = 391.0
+offset_right = 803.0
+offset_bottom = 419.0
+theme_override_font_sizes/font_size = 20
+text = "REALIDAD VIRTUAL • EXPERIENCIA INMERSIVA"
+
+[node name="BotonJugar" type="Button" parent="." unique_id=1930358139]
+layout_mode = 1
+offset_left = 430.0
+offset_top = 510.0
+offset_right = 680.0
+offset_bottom = 575.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_iqqli")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_g4887")
+theme_override_styles/hover = SubResource("StyleBoxFlat_gpnrk")
+text = "JUGAR"
+
+[connection signal="pressed" from="BotonJugar" to="." method="_on_boton_jugar_pressed"]

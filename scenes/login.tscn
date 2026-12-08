@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://cshmq2j2x3dux"]
+
+[ext_resource type="Script" uid="uid://co1w3bedylwc2" path="res://scenes/login.gd" id="1_pymad"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ryv3l"]
+bg_color = Color(0.02745098, 0.08235294, 0.14509805, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.8980392, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pymad"]
+bg_color = Color(0, 0.72156864, 0.83137256, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0.8980392, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0emk2"]
+bg_color = Color(0, 0.8980392, 1, 1)
+
+[node name="Login" type="Control" unique_id=1123396392]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pymad")
+
+[node name="FondoLogin" type="ColorRect" parent="." unique_id=224517735]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03137255, 0.050980393, 0.105882354, 1)
+
+[node name="TituloLogin" type="Label" parent="." unique_id=874717876]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.5
+offset_top = -29.0
+offset_right = 150.5
+offset_bottom = 29.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 42
+text = "BOLIVIA VERSA"
+
+[node name="SubTituloLOgin" type="Label" parent="." unique_id=2052688023]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_top = -278.0
+offset_right = 164.0
+offset_bottom = -255.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "PAINTBALL VR • EXPERIENCIA INMERSIVA"
+
+[node name="PanelLogin" type="PanelContainer" parent="." unique_id=1608398534]
+layout_mode = 0
+offset_left = 366.0
+offset_top = 393.0
+offset_right = 786.0
+offset_bottom = 613.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ryv3l")
+
+[node name="FormularioLogin" type="VBoxContainer" parent="PanelLogin" unique_id=491290583]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TextoAcceso" type="Label" parent="PanelLogin/FormularioLogin" unique_id=1952637228]
+layout_mode = 2
+text = "INICIAR SESIÓN"
+
+[node name="LabelUsuario" type="Label" parent="PanelLogin/FormularioLogin" unique_id=1371052146]
+layout_mode = 2
+text = "USUARIO"
+
+[node name="CampoUsuario" type="LineEdit" parent="PanelLogin/FormularioLogin" unique_id=586441966]
+layout_mode = 2
+placeholder_text = "Ingresa tu usuario"
+
+[node name="LabelContraseña" type="Label" parent="PanelLogin/FormularioLogin" unique_id=275436652]
+layout_mode = 2
+text = "CONTRASEÑA"
+
+[node name="CampoContrasena" type="LineEdit" parent="PanelLogin/FormularioLogin" unique_id=1491377476]
+layout_mode = 2
+placeholder_text = "Ingresa tu contraseña"
+secret = true
+
+[node name="BotonEntrar" type="Button" parent="PanelLogin/FormularioLogin" unique_id=943317603]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_pymad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0emk2")
+text = "INICIAR SESIÓN"
+
+[node name="SolicitudFirebase" type="HTTPRequest" parent="." unique_id=368722784]
+
+[connection signal="pressed" from="PanelLogin/FormularioLogin/BotonEntrar" to="." method="_on_boton_entrar_pressed"]

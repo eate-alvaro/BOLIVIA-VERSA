@@ -1,0 +1,156 @@
+[gd_scene format=3 uid="uid://b2u8gh4tvmac7"]
+
+[ext_resource type="Script" uid="uid://v1p80527b3rn" path="res://scripts/jugador.gd" id="1_w1c00"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7q1sr"]
+albedo_color = Color(0.14956832, 0.33191788, 0.15008593, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_7q1sr"]
+material = SubResource("StandardMaterial3D_7q1sr")
+size = Vector2(40, 40)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7q1sr"]
+radius = 0.4
+height = 1.8
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_u5bk5"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_u5bk5"]
+top_radius = 0.04
+bottom_radius = 0.04
+height = 0.55
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w1c00"]
+size = Vector3(100, 1, 100)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u5bk5"]
+
+[node name="CampoPaintball" type="Node3D" unique_id=338508064]
+
+[node name="Suelo" type="MeshInstance3D" parent="." unique_id=975200240]
+mesh = SubResource("PlaneMesh_7q1sr")
+
+[node name="Obstaculo1" type="CSGBox3D" parent="." unique_id=197890139]
+transform = Transform3D(0.9710913, 0, -0.23870842, 0, 1, 0, 0.23870842, 0, 0.9710913, 0, 1.25, -5)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo2" type="CSGBox3D" parent="." unique_id=796945938]
+transform = Transform3D(0.7248373, 0, -0.6889201, 0, 1, 0, 0.6889201, 0, 0.7248373, 7, 1.25, -5)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo3" type="CSGBox3D" parent="." unique_id=447802441]
+transform = Transform3D(0.88099706, 0, 0.47312176, 0, 1, 0, -0.47312176, 0, 0.88099706, 9.112088, 1.25, 3.1931496)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo4" type="CSGBox3D" parent="." unique_id=900149375]
+transform = Transform3D(0.9566079, 0, -0.2913784, 0, 1, 0, 0.2913784, 0, 0.9566079, -9.148417, 1.25, 7.154389)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo5" type="CSGBox3D" parent="." unique_id=869089690]
+transform = Transform3D(0.88984865, 0, -0.45625576, 0, 1, 0, 0.45625576, 0, 0.88984865, 6.823595, 1.25, 13.263098)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo6" type="CSGBox3D" parent="." unique_id=1990850048]
+transform = Transform3D(0.51829, 0, 0.85520494, 0, 1, 0, -0.85520494, 0, 0.51829, -3.4756927, 1.25, 13.263098)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo7" type="CSGBox3D" parent="." unique_id=1112311780]
+transform = Transform3D(0.51829, 0, 0.85520494, 0, 1, 0, -0.85520494, 0, 0.51829, 7.155159, 1.25, 13.263098)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo8" type="CSGBox3D" parent="." unique_id=1300481435]
+transform = Transform3D(0.51829, 0, 0.85520494, 0, 1, 0, -0.85520494, 0, 0.51829, 15.867363, 1.25, -1.5453568)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo9" type="CSGBox3D" parent="." unique_id=1509188550]
+transform = Transform3D(0.51829, 0, 0.85520494, 0, 1, 0, -0.85520494, 0, 0.51829, 15.867363, 1.25, -12.354911)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo10" type="CSGBox3D" parent="." unique_id=61111481]
+transform = Transform3D(0.51829, 0, 0.85520494, 0, 1, 0, -0.85520494, 0, 0.51829, 15.867363, 1.25, 6.095852)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo11" type="CSGBox3D" parent="." unique_id=1172618036]
+transform = Transform3D(0.51829, 0, 0.85520494, 0, 1, 0, -0.85520494, 0, 0.51829, 15.867363, 1.25, 11.200819)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo12" type="CSGBox3D" parent="." unique_id=332393777]
+transform = Transform3D(0.51829, 0, 0.85520494, 0, 1, 0, -0.85520494, 0, 0.51829, 2.456833, 1.25, -14.078661)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo13" type="CSGBox3D" parent="." unique_id=1834398940]
+transform = Transform3D(0.51829, 0, 0.85520494, 0, 1, 0, -0.85520494, 0, 0.51829, -12.284125, 1.25, -14.078661)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo14" type="CSGBox3D" parent="." unique_id=1838921000]
+transform = Transform3D(0.51829, 0, 0.85520494, 0, 1, 0, -0.85520494, 0, 0.51829, -12.284125, 1.25, -2.432456)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo15" type="CSGBox3D" parent="." unique_id=314608731]
+transform = Transform3D(0.51829, 0, 0.85520494, 0, 1, 0, -0.85520494, 0, 0.51829, -3.4928474, 1.25, -2.432456)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo16" type="CSGBox3D" parent="." unique_id=2103596073]
+transform = Transform3D(0.51829, 0, 0.85520494, 0, 1, 0, -0.85520494, 0, 0.51829, -3.4928474, 1.25, 5.364012)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo17" type="CSGBox3D" parent="." unique_id=599370488]
+transform = Transform3D(0.51829, 0, 0.85520494, 0, 1, 0, -0.85520494, 0, 0.51829, 2.9624271, 1.25, 5.364012)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo18" type="CSGBox3D" parent="." unique_id=1607648383]
+transform = Transform3D(0.98879445, 0, 0.14928305, 0, 1, 0, -0.14928305, 0, 0.98879445, 1.1886444, 1.25, 16.104424)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo19" type="CSGBox3D" parent="." unique_id=546334425]
+transform = Transform3D(0.98879445, 0, 0.14928305, 0, 1, 0, -0.14928305, 0, 0.98879445, 11.298248, 1.25, -14.724337)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="Obstaculo20" type="CSGBox3D" parent="." unique_id=820617959]
+transform = Transform3D(0.98879445, 0, 0.14928305, 0, 1, 0, -0.14928305, 0, 0.98879445, -12.251587, 1.25, 14.749275)
+size = Vector3(5, 2.5, 0.5)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2091584412]
+light_color = Color(0.72156864, 0.90588236, 1, 1)
+light_energy = 1.5
+shadow_enabled = true
+
+[node name="Jugador" type="CharacterBody3D" parent="." unique_id=1644487046]
+script = ExtResource("1_w1c00")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Jugador" unique_id=1049678929]
+shape = SubResource("CapsuleShape3D_7q1sr")
+
+[node name="CuerpoJugador" type="MeshInstance3D" parent="Jugador" unique_id=570829787]
+mesh = SubResource("CapsuleMesh_u5bk5")
+
+[node name="Camera3D" type="Camera3D" parent="Jugador" unique_id=1572224173]
+transform = Transform3D(1, 0, 0, 0, 0.9848077, 0.17364818, 0, -0.17364818, 0.9848077, 0, 1.6, 0)
+current = true
+
+[node name="Arma" type="Node3D" parent="Jugador/Camera3D" unique_id=1890986084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, -0.25, -0.65)
+
+[node name="CuerpoArma" type="MeshInstance3D" parent="Jugador/Camera3D/Arma" unique_id=1027626458]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.25, -0.2, -0.45)
+mesh = SubResource("CylinderMesh_u5bk5")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1244484016]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1030449437]
+shape = SubResource("BoxShape3D_w1c00")
+
+[node name="BloqueAzul1" type="StaticBody3D" parent="." unique_id=216709400]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BloqueAzul1" unique_id=735148557]
+shape = SubResource("BoxShape3D_u5bk5")
+
+[node name="MallaBloque" type="MeshInstance3D" parent="BloqueAzul1" unique_id=723828863]
+
+[node name="BloqueAzul2" type="StaticBody3D" parent="." unique_id=379677687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BloqueAzul2" unique_id=937648312]
+shape = SubResource("BoxShape3D_u5bk5")
+
+[node name="MallaBloque" type="MeshInstance3D" parent="BloqueAzul2" unique_id=78924270]
